@@ -1,9 +1,17 @@
-
+import ThemeToggle from "./ThemeToggle";
 function Header() {
     return(
-    <div className="navbar bg-base-100 shadow-sm bg-blue-400 h-[10vh] pl-5 pt-7" >
-    <a className="btn btn-ghost text-3xl text-white">Budget Tracker</a>
+    <div className="navbar  shadow-sm bg-primary h-[10vh] pl-5 pt-7 flex justify-between" >
+        <a className="btn btn-ghost text-3xl text-white">Budget Tracker</a>
+
+       <ThemeToggle/>
+
+
+
+
     </div>
+
+    
 
     )
 }
