@@ -1,12 +1,11 @@
-function Footer() {
-    return(
-        <footer className="footer">
-            <div className=" p-4 bg-secondary text-white h-[5vh]">
-                <div className="grid-flow-col text-center gap-4 md:place-self-center md:justify-self-end">
-                    <p>Copyright © 2023 - All right reserved by Budget Tracker</p>
-                </div>
-            </div>
-        </footer>
-    ) 
+﻿function Footer() {
+  return (
+    <footer className="border-t border-slate-200 bg-slate-950 text-slate-400">
+      <div className="mx-auto flex max-w-7xl flex-col gap-2 px-4 py-6 text-sm sm:flex-row sm:items-center sm:justify-between sm:px-6">
+        <p>© 2026 Budget Tracker. All rights reserved.</p>
+        <p>Designed for simple expense tracking.</p>
+      </div>
+    </footer>
+  );
 }
 export default Footer;
